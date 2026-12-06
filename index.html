@@ -119,7 +119,7 @@ nav a:hover{color:var(--ink)}
 [data-v]:not(.on){display:none!important}
 .pg{padding-top:clamp(110px,11vw,160px)}
 nav a.cur{color:var(--ink);box-shadow:0 2px 0 var(--acc)}
-.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:36px}
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:36px}
 .svc{background:var(--bg);padding:30px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;transition:background .25s}
 .svc:hover{background:#111922}
 .svc .k{font:500 13px "IBM Plex Mono",monospace;color:var(--acc);margin-bottom:10px}
@@ -127,6 +127,9 @@ nav a.cur{color:var(--ink);box-shadow:0 2px 0 var(--acc)}
 .svc p{color:var(--mut);margin-bottom:18px}
 .svc .go{margin-top:auto;font-weight:600;color:var(--acc)}
 .svc:hover .go{text-decoration:underline}
+@media(min-width:1021px){.svc:last-child:nth-child(3n+1){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;grid-template-areas:"k p go" "h p go";column-gap:40px;align-items:center;background:linear-gradient(90deg,rgba(63,184,175,.07),transparent 70%),var(--bg)}.svc:last-child:nth-child(3n+1) .k{grid-area:k;align-self:end}.svc:last-child:nth-child(3n+1) h3{grid-area:h;margin:0}.svc:last-child:nth-child(3n+1) p{grid-area:p;margin:0}.svc:last-child:nth-child(3n+1) .go{grid-area:go;margin:0;white-space:nowrap}}
+@media(max-width:1020px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:701px) and (max-width:1020px){.svc:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"k go" "h go" "p go";column-gap:40px;align-items:center;background:linear-gradient(90deg,rgba(63,184,175,.07),transparent 70%),var(--bg)}.svc:last-child:nth-child(odd) .k{grid-area:k;align-self:end}.svc:last-child:nth-child(odd) h3{grid-area:h;margin:0}.svc:last-child:nth-child(odd) p{grid-area:p;margin:0}.svc:last-child:nth-child(odd) .go{grid-area:go;margin:0;white-space:nowrap}.svc:last-child:nth-child(odd) h3{margin-bottom:.3em}}
 @media(max-width:700px){.svcs{grid-template-columns:minmax(0,1fr)}}
 .off h3.ot{font-size:24px;margin:0;padding-top:40px}
 
