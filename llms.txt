@@ -1,0 +1,31 @@
+# DFIR Consulting
+
+> Cabinet de cybersécurité indépendant pour les cabinets professionnels et les PME d'Amérique du Nord (Canada, États-Unis). Réponse à incident, forensique numérique, SOC 24/7, renseignement sur la menace (CTI), DLP, pentest automatisé et IA privée hébergée sur nos propres serveurs. Chaque service existe en service géré ou en régie. Français et anglais.
+
+Independent cybersecurity firm for professional firms and small and mid-size businesses in North America: incident response, digital forensics, 24/7 managed SOC, threat intelligence, data loss prevention, automated penetration testing and private AI. Available as a managed service or as staff augmentation. French and English.
+
+- Urgence / incident en cours : urgence@dfir-consulting.com
+- Contact : contact@dfir-consulting.com
+- Zone : NORAM (Canada, États-Unis), siège au Canada
+
+## Services
+
+- [Réponse à incident](https://www.dfir-consulting.com/#incident): rançongiciel, courriel piraté, fraude au virement, intrusion. Confinement, enquête, remise en route, forfait d'intervention.
+- [SOC 24/7](https://www.dfir-consulting.com/#soc): surveillance des postes (EDR) et des comptes Microsoft 365, Google Workspace ou Gmail, en heures ouvrables ou 24/7. Tri par IA, analyse et action par nos analystes.
+- [Renseignement sur la menace (CTI)](https://www.dfir-consulting.com/#cti): plateforme OpenCTI et MISP, flux filtrés par secteur, livraison par TAXII 2.1, API, synchronisation MISP ou blocage direct dans Microsoft 365, Google Workspace et pare-feu.
+- [Forensique numérique](https://www.dfir-consulting.com/#forensique): copie bit à bit, empreintes SHA-256, chaîne de possession, rapport d'expertise utilisable devant un assureur ou un tribunal.
+- [DLP et protection des données](https://www.dfir-consulting.com/#dlp): classification en 4 niveaux, Microsoft Purview ou DLP Google Workspace, journaux d'audit, chiffrement, accompagnement Loi 25.
+- [Pentest automatisé et vulnérabilités](https://www.dfir-consulting.com/#vuln): scan hebdomadaire interne et externe, surface d'attaque (Shodan, Censys, certificats), priorisation CISA KEV, re-test des correctifs.
+- [IA privée DFIR](https://www.dfir-consulting.com/#ia): analyse de journaux et documents par un modèle hébergé sur nos serveurs en Amérique du Nord, sans fournisseur d'IA public.
+
+## Ressources
+
+- [Plan de réponse à incident pour PME (PDF, FR)](https://www.dfir-consulting.com/guide/plan-reponse-incident-pme.pdf): quoi faire dans les premières heures, obligations Loi 25, fiche de contacts d'urgence.
+- [Incident response plan for small businesses (PDF, EN)](https://www.dfir-consulting.com/guide/incident-response-plan-smb.pdf)
+- [Veille hebdomadaire](https://www.dfir-consulting.com/#veille): une attaque réelle par semaine depuis janvier 2026, avec sources.
+- [Simulateur d'impact](https://www.dfir-consulting.com/#impact): estimation indicative des pertes selon le chiffre d'affaires et le secteur.
+
+## Optional
+
+- [Version complète en Markdown](https://www.dfir-consulting.com/llms-full.txt): tout le contenu du site en texte.
+- [Conditions, confidentialité, cookies](https://www.dfir-consulting.com/#legal)

@@ -1,0 +1,97 @@
+# DFIR Consulting : contenu complet
+
+> Cabinet de cybersécurité indépendant pour les cabinets professionnels (avocats, comptables, notaires) et les PME d'Amérique du Nord. Une seule équipe, sept expertises. Chaque service existe en service (vous achetez un résultat, on gère tout) ou en régie (un de nos experts rejoint votre équipe).
+
+Contact : contact@dfir-consulting.com · Urgence : urgence@dfir-consulting.com · Zone : NORAM, siège au Canada · Langues : français, anglais · Réponse sous un jour ouvrable, incidents en priorité.
+
+## Pourquoi DFIR Consulting
+
+- La cybersécurité est notre seul métier.
+- Des experts, pas un centre d'appels : la personne qui répond est celle qui enquête.
+- Méthode forensique : copie bit à bit, empreintes, chaîne de possession.
+- Technique avec l'équipe TI, clair avec la direction.
+- Indépendants : on ne vend pas de logiciel, on travaille avec vos outils.
+
+## Réponse à incident
+
+Rançongiciel, courriel piraté, fraude au virement, intrusion : on contient, on enquête, on remet sur pied. Forfait d'intervention disponible pour avoir une équipe prête avant l'incident.
+
+Exemple (scénario fictif) : un cabinet comptable de 8 personnes sous Microsoft 365 reçoit un faux courriel DocuSign. Le compte d'une employée est volé, une règle de transfert cachée est créée, une fraude au virement est tentée, puis des fichiers chiffrés se synchronisent dans OneDrive et SharePoint. On coupe les accès, on révoque les sessions, on restaure les versions saines, on enquête dans les journaux d'audit et on met en place DLP et chiffrement pendant la reprise.
+
+Les bons réflexes en cas d'incident :
+1. Couper internet et le réseau des postes touchés, sans les éteindre (la mémoire vive contient des preuves).
+2. Ne pas payer et ne pas répondre à l'attaquant.
+3. Noter ce qu'on a vu, avec l'heure.
+4. Ne pas toucher aux journaux ni aux sauvegardes.
+5. Écrire à urgence@dfir-consulting.com.
+
+## SOC 24/7 (centre des opérations de sécurité)
+
+Pensé pour les cabinets et les PME. On surveille vos ordinateurs et vos comptes Gmail, Google Workspace ou Microsoft 365, en heures ouvrables ou 24/7. Une connexion bizarre, un courriel piégé : on bloque d'abord, on explique ensuite.
+
+- Installation et réglage d'un EDR sur Windows et Mac, à distance, si vous n'avez pas d'outil.
+- Connexion de Microsoft 365 ou Google Workspace : connexions, partages, transferts de courriels.
+- Une IA fait le premier tri des alertes, nos analystes analysent et agissent.
+- Analyse des courriels signalés par vos employés, honeypots, rapports mensuels.
+- Durcissement et diagnostic express (10 questions) inclus dans la démarche.
+- Relais 24/7 avec des partenaires dans d'autres fuseaux horaires, sans supplément.
+
+## Renseignement sur la menace (CTI)
+
+Plateforme OpenCTI synchronisée avec MISP. Sources : abuse.ch (URLhaus, ThreatFox, MalwareBazaar), AlienVault OTX, flux OSINT MISP du CIRCL, catalogue CISA KEV, Centre canadien pour la cybersécurité, surveillance des fuites et forums, indicateurs anonymisés issus de nos interventions, sources commerciales selon la formule.
+
+Chaque indicateur est dédoublonné, noté, daté et expire automatiquement. Livraison : portail OpenCTI, TAXII 2.1, synchronisation MISP, API, export CSV ou STIX. Sans SIEM ni MISP, on pousse les blocages directement dans Microsoft 365, Google Workspace ou le pare-feu. Synthèse mensuelle pour la direction.
+
+## Forensique numérique
+
+Après une attaque, une fraude ou le départ d'un employé avec des données, on établit des faits incontestables.
+
+1. Préserver : isoler sans éteindre, capturer la mémoire vive.
+2. Copier bit à bit : image complète du disque à travers un bloqueur d'écriture. L'original n'est jamais modifié.
+3. Sceller : empreinte SHA-256 de l'original et de la copie. Un seul bit modifié change toute l'empreinte.
+4. Tracer : chaîne de possession (qui, quand, où, pourquoi).
+5. Analyser : sur la copie uniquement (chronologie, fichiers supprimés, clés USB, courriels, journaux cloud).
+6. Rapporter : rapport factuel et reproductible pour un assureur, les autorités ou un tribunal.
+
+Cas typiques : rançongiciel et intrusion, vol de données par un employé, fraude interne, enquête RH ou litige, appui aux avocats. Reverse engineering de maliciels avec des partenaires spécialisés.
+
+## DLP (prévention des fuites de données)
+
+Savoir où sont les données sensibles, les étiqueter et les chiffrer, empêcher qu'elles sortent.
+
+- Activation et conservation des journaux d'audit (Purview Audit, Exchange Online, SharePoint, OneDrive, Google Workspace).
+- Nomenclature en 4 niveaux : Public, Interne, Confidentiel, Restreint. Exemple : un relevé bancaire est Restreint, donc chiffré et son envoi externe est bloqué.
+- Politiques DLP sur courriel, cloud, clés USB, impression avec Microsoft Purview ou Google Workspace.
+- Contrôle des partages externes SharePoint, OneDrive et Drive.
+- Accompagnement Loi 25 (Québec) et LPRPDE.
+- Diagnostic DLP en 10 questions avec statut et trois priorités.
+
+## Pentest automatisé et gestion des vulnérabilités
+
+Chaque semaine : inventaire de ce qui est exposé, scan et pentest automatisé (failles connues, mots de passe faibles, double authentification manquante, mauvais réglages), priorisation selon le catalogue CISA KEV, suivi et re-test des correctifs. Une liste courte triée par risque réel, pas un rapport de 200 pages.
+
+Scan externe continu comme un attaquant : Shodan, Censys, sous-domaines et journaux de certificats, identifiants ayant fuité, alerte dès qu'un nouvel actif apparaît. Uniquement sur votre périmètre, avec autorisation écrite. Chaque faille trouvée devient une règle de détection pour le SOC.
+
+## IA privée DFIR
+
+Un modèle ouvert hébergé sur nos serveurs en Amérique du Nord, sans connexion à un service d'IA public. Vos données ne servent jamais à entraîner un modèle et sont effacées à la fin du mandat, attestation à l'appui. Usages : tri des alertes SOC, résumés d'incidents, recherche dans vos documents internes, analyse de journaux, classification DLP, rapports en français et en anglais.
+
+## Partenaires
+
+Renfort de partenaires de confiance au Canada, en France, au Maroc, à Dubaï et à Singapour pour le SOC 24/7, le reverse engineering et le pentest. Un seul interlocuteur, prix tout compris. Les partenaires travaillent sur nos serveurs : vos données ne sont jamais copiées chez eux.
+
+## Questions fréquentes
+
+**Que faire si on subit un rançongiciel ?** Couper le réseau des postes touchés sans les éteindre, ne pas payer, noter les heures, ne pas toucher aux sauvegardes, puis écrire à urgence@dfir-consulting.com.
+
+**Le SOC est-il adapté à un cabinet de 5 à 50 personnes ?** Oui. Il couvre les postes Windows et Mac et les comptes Microsoft 365, Google Workspace ou Gmail, en heures ouvrables ou 24/7.
+
+**Quelle différence entre service et régie ?** En service, vous achetez un résultat et on gère tout. En régie, un de nos experts rejoint votre équipe.
+
+**Nos données sortent-elles du Canada ou des États-Unis ?** L'analyse et l'IA tournent sur les serveurs DFIR en Amérique du Nord. Les partenaires travaillent sur nos serveurs.
+
+**Un rapport forensique est-il recevable ?** Il est factuel, reproductible et documente la chaîne de possession, pour un assureur, les autorités ou un tribunal.
+
+## English summary
+
+DFIR Consulting is an independent cybersecurity firm for professional firms and SMBs in North America. Services: incident response (ransomware, business email compromise, wire fraud, intrusion), digital forensics (bit-for-bit imaging, SHA-256, chain of custody, court-ready reports), 24/7 managed SOC for endpoints and Microsoft 365 / Google Workspace, threat intelligence on OpenCTI and MISP (TAXII 2.1, API, MISP sync), data loss prevention (Microsoft Purview, Google Workspace, Quebec Law 25), weekly automated penetration testing and vulnerability management (CISA KEV prioritization, external attack surface monitoring), and private AI hosted on our own North American servers. Managed service or staff augmentation. Emergency: urgence@dfir-consulting.com. Contact: contact@dfir-consulting.com.
