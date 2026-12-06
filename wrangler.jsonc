@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dfir-site",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  // Site statique : tout le dossier est publié, sauf ce qui est listé dans .assetsignore
+  "assets": { "directory": "." }
+}
