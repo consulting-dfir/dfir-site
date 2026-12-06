@@ -26,5 +26,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://www.dfir-consulting.com/sitemap.xml
-# Résumé pour les IA : https://www.dfir-consulting.com/llms.txt
+Sitemap: https://dfir-consulting.com/sitemap.xml
+# Résumé pour les IA : https://dfir-consulting.com/llms.txt
