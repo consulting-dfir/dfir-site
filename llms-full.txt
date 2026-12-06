@@ -2,7 +2,7 @@
 
 > Cabinet de cybersécurité indépendant pour les cabinets professionnels (avocats, comptables, notaires) et les PME d'Amérique du Nord. Une seule équipe, sept expertises. Chaque service existe en service (vous achetez un résultat, on gère tout) ou en régie (un de nos experts rejoint votre équipe).
 
-Contact : contact@dfir-consulting.com · Urgence : urgence@dfir-consulting.com · Zone : NORAM, siège au Canada · Langues : français, anglais · Réponse sous un jour ouvrable, incidents en priorité.
+Contact : contact@consulting-dfir.com · Urgence : urgence@consulting-dfir.com · Zone : NORAM, siège au Canada · Langues : français, anglais · Réponse sous un jour ouvrable, incidents en priorité.
 
 ## Pourquoi DFIR Consulting
 
@@ -23,7 +23,7 @@ Les bons réflexes en cas d'incident :
 2. Ne pas payer et ne pas répondre à l'attaquant.
 3. Noter ce qu'on a vu, avec l'heure.
 4. Ne pas toucher aux journaux ni aux sauvegardes.
-5. Écrire à urgence@dfir-consulting.com.
+5. Écrire à urgence@consulting-dfir.com.
 
 ## SOC 24/7 (centre des opérations de sécurité)
 
@@ -82,7 +82,7 @@ Renfort de partenaires de confiance au Canada, en France, au Maroc, à Dubaï et
 
 ## Questions fréquentes
 
-**Que faire si on subit un rançongiciel ?** Couper le réseau des postes touchés sans les éteindre, ne pas payer, noter les heures, ne pas toucher aux sauvegardes, puis écrire à urgence@dfir-consulting.com.
+**Que faire si on subit un rançongiciel ?** Couper le réseau des postes touchés sans les éteindre, ne pas payer, noter les heures, ne pas toucher aux sauvegardes, puis écrire à urgence@consulting-dfir.com.
 
 **Le SOC est-il adapté à un cabinet de 5 à 50 personnes ?** Oui. Il couvre les postes Windows et Mac et les comptes Microsoft 365, Google Workspace ou Gmail, en heures ouvrables ou 24/7.
 
@@ -94,4 +94,4 @@ Renfort de partenaires de confiance au Canada, en France, au Maroc, à Dubaï et
 
 ## English summary
 
-DFIR Consulting is an independent cybersecurity firm for professional firms and SMBs in North America. Services: incident response (ransomware, business email compromise, wire fraud, intrusion), digital forensics (bit-for-bit imaging, SHA-256, chain of custody, court-ready reports), 24/7 managed SOC for endpoints and Microsoft 365 / Google Workspace, threat intelligence on OpenCTI and MISP (TAXII 2.1, API, MISP sync), data loss prevention (Microsoft Purview, Google Workspace, Quebec Law 25), weekly automated penetration testing and vulnerability management (CISA KEV prioritization, external attack surface monitoring), and private AI hosted on our own North American servers. Managed service or staff augmentation. Emergency: urgence@dfir-consulting.com. Contact: contact@dfir-consulting.com.
+DFIR Consulting is an independent cybersecurity firm for professional firms and SMBs in North America. Services: incident response (ransomware, business email compromise, wire fraud, intrusion), digital forensics (bit-for-bit imaging, SHA-256, chain of custody, court-ready reports), 24/7 managed SOC for endpoints and Microsoft 365 / Google Workspace, threat intelligence on OpenCTI and MISP (TAXII 2.1, API, MISP sync), data loss prevention (Microsoft Purview, Google Workspace, Quebec Law 25), weekly automated penetration testing and vulnerability management (CISA KEV prioritization, external attack surface monitoring), and private AI hosted on our own North American servers. Managed service or staff augmentation. Emergency: urgence@consulting-dfir.com. Contact: contact@consulting-dfir.com.

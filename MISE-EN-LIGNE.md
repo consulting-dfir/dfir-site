@@ -49,7 +49,7 @@ Les fichiers sont dans le dossier guide/ (FR et EN). Chaque téléchargement t'e
 Le PDF porte le nom provisoire « DFIR Consulting » : quand le nom final est choisi, demande-moi de le régénérer.
 
 ## 8. Référencement Google
-1. Le domaine dfir-consulting.com est déjà en place dans index.html (balises canonical, og:url, JSON-LD), robots.txt et sitemap.xml.
+1. Le domaine consulting-dfir.com est déjà en place dans index.html (balises canonical, og:url, JSON-LD), robots.txt et sitemap.xml.
 2. Google Search Console (search.google.com/search-console) > Ajouter une propriété > Domaine > copie l'enregistrement TXT dans le DNS Cloudflare > Valider.
 3. Search Console > Sitemaps > ajoute sitemap.xml.
 
