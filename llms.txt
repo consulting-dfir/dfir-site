@@ -1,6 +1,6 @@
 # DFIR Consulting
 
-> Cabinet de cybersécurité indépendant pour les cabinets professionnels et les PME d'Amérique du Nord (Canada, États-Unis). Réponse à incident, forensique numérique, SOC 24/7, renseignement sur la menace (CTI), DLP, pentest automatisé et IA privée hébergée sur nos propres serveurs. Chaque service existe en service géré ou en régie. Français et anglais.
+> Cybersécurité Build & Run : on construit la sécurité avec vous (échange, feuille de route, mise en place), puis on la fait tourner (SOC, CTI, pentest continu, revues mensuelles). Cabinet de cybersécurité indépendant pour les cabinets professionnels et les PME d'Amérique du Nord (Canada, États-Unis). Réponse à incident, forensique numérique, SOC 24/7, renseignement sur la menace (CTI), DLP, pentest automatisé et IA privée hébergée sur nos propres serveurs. Chaque service existe en service géré ou en régie. Français et anglais.
 
 Independent cybersecurity firm for professional firms and small and mid-size businesses in North America: incident response, digital forensics, 24/7 managed SOC, threat intelligence, data loss prevention, automated penetration testing and private AI. Available as a managed service or as staff augmentation. French and English.
 

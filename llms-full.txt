@@ -4,6 +4,14 @@
 
 Contact : contact@consulting-dfir.com · Urgence : urgence@consulting-dfir.com · Zone : NORAM, siège au Canada · Langues : français, anglais · Réponse sous un jour ouvrable, incidents en priorité.
 
+## Démarche Build & Run
+
+Build : on discute (premier échange gratuit), on conçoit (état des lieux, feuille de route, budget), on met en place (EDR, double authentification, durcissement Microsoft 365 ou Google, sauvegardes, DLP, journaux). Run : on surveille (SOC, CTI, pentest hebdomadaire), on améliore (revue mensuelle, rapport pour la direction), on intervient si un incident survient.
+
+Exemple : cabinet comptable de 25 personnes. Semaine 1 atelier et état des lieux, semaines 2-3 feuille de route validée, mois 1-2 EDR, MFA, Microsoft 365 durci, sauvegardes testées, mois 3 le SOC prend le relais, ensuite revue mensuelle et pentest hebdomadaire.
+
+Urgence : page dédiée https://consulting-dfir.com/#urgence avec formulaire, ou urgence@consulting-dfir.com.
+
 ## Pourquoi DFIR Consulting
 
 - La cybersécurité est notre seul métier.
