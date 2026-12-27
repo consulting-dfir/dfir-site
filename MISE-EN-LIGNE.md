@@ -30,7 +30,7 @@ Avec clé (mieux) : web3forms.com > entre contact@tondomaine.com > tu reçois un
 
 ## 5. Flux en direct : carte des attaques et ransomware watch
 Rien à faire : le relais (worker/worker-attaques.js) est publié avec le site à chaque push, et répond sur consulting-dfir.com/attaques et consulting-dfir.com/ransomware.
-Actualisé toutes les 10 minutes environ. Si la source est en panne, le site montre la dernière liste connue avec sa date.
+Actualisé toutes les 10 minutes environ. La carte ne montre que les serveurs vus en ligne depuis 30 jours ; s'il n'y en a aucun, elle affiche les tendances. Si la source est en panne, le site montre la dernière liste connue avec sa date.
 Pour vérifier : ouvre consulting-dfir.com/ransomware, le champ "updated" donne l'heure de la dernière mise à jour. En cas d'erreur : Cloudflare > Workers & Pages > dfir-site > Logs.
 Sources : Feodo Tracker (abuse.ch) et RansomLook (licence CC BY 4.0 : la mention de la source sous le tableau doit rester).
 

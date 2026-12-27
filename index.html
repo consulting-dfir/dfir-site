@@ -2335,7 +2335,7 @@ async function live() {
   for (const u of urls) {
     try {
       const r = await fetch(u, { cache: "no-store" }); if (!r.ok) continue;
-      const j = await r.json(); const a = (Array.isArray(j) ? j : (j.data || j.items || [])).map(x => ({ c: String(x.country || x.src || "").toUpperCase(), m: x.malware || x.type || "C2", ip: String(x.ip_address || x.ip || "") })).filter(x => PTS[x.c]);
+      const j = await r.json(); const a = (Array.isArray(j) ? j : (j.data || j.items || [])).filter(x => !x.last_online || Date.now() - Date.parse(x.last_online) < 30 * 864e5).map(x => ({ c: String(x.country || x.src || "").toUpperCase(), m: x.malware || x.type || "C2", ip: String(x.ip_address || x.ip || "") })).filter(x => PTS[x.c]);
       if (a.length) { LIVE = a; SRC = (u === CONFIG.liveFeed && j.source) || "Feodo Tracker (abuse.ch)"; note(); return; }
     } catch (e) {}
   }

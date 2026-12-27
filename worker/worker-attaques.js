@@ -5,8 +5,9 @@
 const FRESH = 600;        // on interroge la source au plus toutes les 10 min (par centre de données)
 const KEEP = 7 * 86400;   // dernière bonne réponse gardée en secours si la source est en panne
 const SRC = {
-  "/attaques": { url: "https://feodotracker.abuse.ch/downloads/ipblocklist.json", source: "Feodo Tracker (abuse.ch)",
-    map: j => j.filter(x => x.country).map(x => ({ country: x.country, malware: x.malware, ip: x.ip_address, last_online: x.last_online })) },
+  "/attaques": { url: "https://feodotracker.abuse.ch/downloads/ipblocklist.json", source: "Feodo Tracker (abuse.ch)", videOk: true,
+    // seulement les serveurs vus en ligne depuis 30 jours : le site les présente comme actifs
+    map: j => j.filter(x => x.country && Date.now() - Date.parse(x.last_online) < 30 * 864e5).map(x => ({ country: x.country, malware: x.malware, ip: x.ip_address, last_online: x.last_online })) },
   "/ransomware": { url: "https://www.ransomlook.io/api/recent/10", source: "RansomLook (CC BY 4.0)",
     map: j => j.filter(x => x.post_title && !x.private).map(x => ({ post_title: x.post_title, discovered: x.discovered, description: x.description, group_name: x.group_name })) }
 };
@@ -25,8 +26,8 @@ export default {
     try {
       const r = await fetch(s.url, { headers: { "user-agent": "dfir-site-feed", accept: "application/json" }, signal: AbortSignal.timeout(8000) });
       if (!r.ok) throw new Error("HTTP " + r.status);
-      const j = await r.json(), items = Array.isArray(j) ? s.map(j) : [];
-      if (!items.length) throw new Error("liste vide");
+      const j = await r.json(), items = Array.isArray(j) ? s.map(j) : null;
+      if (!items || (!items.length && !s.videOk)) throw new Error("liste vide");
       const data = { source: s.source, updated: new Date().toISOString(), items };
       ctx.waitUntil(cache.put(key, json(data, 200, "public, max-age=" + KEEP)));
       return json(data, 200, "public, max-age=60");
