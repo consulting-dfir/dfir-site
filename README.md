@@ -7,4 +7,5 @@ Pas de build : dossier de sortie `/`.
 - guide/ : guides PDF FR/EN
 - logo/ : propositions de logo
 - worker/worker-attaques.js : flux en direct /attaques et /ransomware, publié avec le site (wrangler.jsonc)
+- worker/formulaires.js : envoi des formulaires par courriel (/envoyer)
 - MISE-EN-LIGNE.md : guide de mise en ligne et de configuration

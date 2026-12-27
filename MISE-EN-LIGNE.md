@@ -5,7 +5,6 @@ Ouvre index.html, cherche "À MODIFIER" (vers la fin) et change :
 - name / short / sub : le nom de l'entreprise
 - email / urgentEmail : ex. contact@tondomaine.com
 - (pas de téléphone : l'urgence passe par courriel et formulaire)
-- web3formsKey : voir étape 4 (optionnel au début)
 
 ## 2. Mettre en ligne
 1. dash.cloudflare.com > Workers & Pages > Create application
@@ -24,9 +23,15 @@ Mise à jour plus tard : projet > Create a new deployment > re-glisser le dossie
 
 Attention : ne touche pas aux enregistrements MX (ceux de Google Workspace pour tes courriels).
 
-## 4. Formulaire de contact
-Sans clé : le formulaire ouvre le logiciel de courriel du visiteur.
-Avec clé (mieux) : web3forms.com > entre contact@tondomaine.com > tu reçois une clé par courriel > colle-la dans web3formsKey > redéploie. Les demandes arrivent directement dans ta boîte.
+## 4. Formulaires (urgence, contact, guide)
+Chaque demande part directement par courriel, sans rien ouvrir chez le visiteur et sans rien enregistrer. Code : worker/formulaires.js.
+- Urgence -> urgence@consulting-dfir.com. Contact et guide -> contact@consulting-dfir.com. Expéditeur : site@consulting-dfir.com (pas besoin de créer cette boîte).
+
+À faire une fois dans Cloudflare (gratuit) :
+1. Compute > Email Service > Email Sending > Onboard Domain > consulting-dfir.com > Done. Cela ajoute des enregistrements sur cf-bounce.consulting-dfir.com, sans toucher au MX de Google.
+2. Email Service > Email Routing > Destination addresses : ajoute urgence@ et contact@, puis clique sur le lien de vérification reçu dans chaque boîte. N'active PAS Email Routing sur le domaine : il remplacerait le MX de Google.
+Sans ces étapes, le visiteur voit « L'envoi a échoué » avec un lien vers un courriel déjà rempli.
+En cas de souci : Workers & Pages > dfir-site > Logs (code d'erreur).
 
 ## 5. Flux en direct : carte des attaques et ransomware watch
 Rien à faire : le relais (worker/worker-attaques.js) est publié avec le site à chaque push, et répond sur consulting-dfir.com/attaques et consulting-dfir.com/ransomware.
@@ -40,7 +45,7 @@ Ou Calendly (gratuit pour 1 type de rendez-vous) : créer un événement de 30 m
 Colle le lien dans bookingUrl (bloc CONFIG). Vide = le bouton préremplit le formulaire de contact.
 
 ## 7. Guide PDF (prospects)
-Les fichiers sont dans le dossier guide/ (FR et EN). Chaque téléchargement t'envoie le courriel du visiteur par Web3Forms (si la clé web3formsKey est remplie), avec son consentement oui/non.
+Les fichiers sont dans le dossier guide/ (FR et EN). Chaque téléchargement t'envoie le courriel du visiteur à contact@ (voir étape 4), avec son consentement oui/non.
 Le PDF porte le nom provisoire « DFIR Consulting » : quand le nom final est choisi, demande-moi de le régénérer.
 
 ## 8. Référencement Google
