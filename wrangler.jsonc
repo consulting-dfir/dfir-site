@@ -3,6 +3,10 @@
   "name": "dfir-site",
   "compatibility_date": "2026-12-01",
   "observability": { "enabled": true },
+  // Répond à /attaques et /ransomware (flux en direct) ; tout le reste vient des fichiers du site
+  "main": "worker/worker-attaques.js",
+  // Requis par Cloudflare pour construire un aperçu de chaque pull request (sans toucher au site en ligne)
+  "previews": {},
   // Site statique : tout le dossier est publié, sauf ce qui est listé dans .assetsignore
   "assets": { "directory": "." }
 }
