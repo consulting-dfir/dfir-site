@@ -1405,8 +1405,8 @@ const CONFIG = {
   sub:   "CONSULTING",
   email: "contact@consulting-dfir.com",
   urgentEmail: "urgence@consulting-dfir.com",
-  liveFeed: "",         // optionnel : URL du flux d'attaques (voir worker-attaques.js). Vide = Feodo Tracker, sinon tendances
-  ransomFeed: "",       // optionnel : URL du worker + "/ransomware" (voir worker-attaques.js)
+  liveFeed: "/attaques",       // flux de la carte, fourni par worker/worker-attaques.js (publié avec le site)
+  ransomFeed: "/ransomware",   // flux des victimes revendiquées, même worker
   bookingUrl: "",       // lien de prise de rendez-vous (Google Agenda « page de réservation » ou Calendly). Vide = formulaire prérempli
   cfAnalyticsToken: "", // jeton Cloudflare Web Analytics (sans cookie). Vide = rien (ou activer dans Pages > Metrics)
   privacyOfficer: "",   // nom du responsable de la protection des renseignements personnels (Loi 25)
@@ -2461,7 +2461,8 @@ async function load() {
     try {
       const r = await fetch(u, { cache: "no-store" }); if (!r.ok) continue;
       const j = await r.json(); const a = (Array.isArray(j) ? j : j.items || []).filter(x => x.post_title && !x.private).map(x => [x.post_title, x.discovered, x.description, x.group_name]);
-      if (a.length) { render(a, true); return; }
+      // source en panne : le worker renvoie sa dernière bonne copie, affichée avec sa date et non "En direct"
+      if (a.length) { render(a, !(j.updated && Date.now() - Date.parse(j.updated) > 36e5), j.updated); return; }
     } catch (e) {}
   }
   if (!$("rwl").children.length) render(SNAP.d, false, SNAP.t);

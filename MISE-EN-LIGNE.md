@@ -28,15 +28,10 @@ Attention : ne touche pas aux enregistrements MX (ceux de Google Workspace pour 
 Sans clé : le formulaire ouvre le logiciel de courriel du visiteur.
 Avec clé (mieux) : web3forms.com > entre contact@tondomaine.com > tu reçois une clé par courriel > colle-la dans web3formsKey > redéploie. Les demandes arrivent directement dans ta boîte.
 
-## 5. Flux en direct : carte des attaques et ransomware watch (optionnel)
-Sans rien faire : la carte affiche des tendances illustratives, et le ransomware watch essaie de lire RansomLook en direct, sinon il montre un instantané réel daté.
-Pour du direct fiable :
-1. Cloudflare > Workers & Pages > Create > Worker > Hello World > Deploy, puis Edit code.
-2. Colle le contenu de worker-attaques.js (fourni à côté du dossier site) > Deploy.
-3. Dans le bloc CONFIG en bas d'index.html :
-   liveFeed:   "https://<ton-worker>.workers.dev/attaques"
-   ransomFeed: "https://<ton-worker>.workers.dev/ransomware"
-4. Redéploie le site. Gratuit (100 000 requêtes par jour), cache de 10 minutes.
+## 5. Flux en direct : carte des attaques et ransomware watch
+Rien à faire : le relais (worker/worker-attaques.js) est publié avec le site à chaque push, et répond sur consulting-dfir.com/attaques et consulting-dfir.com/ransomware.
+Actualisé toutes les 10 minutes environ. Si la source est en panne, le site montre la dernière liste connue avec sa date.
+Pour vérifier : ouvre consulting-dfir.com/ransomware, le champ "updated" donne l'heure de la dernière mise à jour. En cas d'erreur : Cloudflare > Workers & Pages > dfir-site > Logs.
 Sources : Feodo Tracker (abuse.ch) et RansomLook (licence CC BY 4.0 : la mention de la source sous le tableau doit rester).
 
 ## 6. Prise de rendez-vous (appel découverte 30 min)
