@@ -1,7 +1,9 @@
 // Flux en direct du site : carte des attaques + ransomware watch.
 // Publié avec le site (voir "main" dans wrangler.jsonc) : rien à déployer à part.
-// Les fichiers du site sont servis en premier ; ce script ne répond qu'à /attaques et /ransomware.
+// Les fichiers du site sont servis en premier ; ce script ne répond qu'à /attaques, /ransomware et /envoyer (formulaires.js).
 // Sources : Feodo Tracker (abuse.ch) pour les serveurs C2 actifs, RansomLook (CC BY 4.0, citer la source) pour les victimes revendiquées.
+import { envoyer } from "./formulaires.js";
+
 const FRESH = 600;        // on interroge la source au plus toutes les 10 min (par centre de données)
 const KEEP = 7 * 86400;   // dernière bonne réponse gardée en secours si la source est en panne
 const SRC = {
@@ -16,6 +18,7 @@ const json = (data, status, cache) => new Response(JSON.stringify(data), { statu
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url), path = url.pathname.replace(/\/$/, ""), s = SRC[path];
+    if (path === "/envoyer") return envoyer(request, env);
     if (!s) return new Response("Not found", { status: 404 });
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Method not allowed", { status: 405, headers: { allow: "GET, HEAD" } });
 

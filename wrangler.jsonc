@@ -3,8 +3,12 @@
   "name": "dfir-site",
   "compatibility_date": "2026-12-01",
   "observability": { "enabled": true },
-  // Répond à /attaques et /ransomware (flux en direct) ; tout le reste vient des fichiers du site
+  // Répond à /attaques et /ransomware (flux en direct) et à /envoyer (formulaires) ; tout le reste vient des fichiers du site
   "main": "worker/worker-attaques.js",
+  // Envoi des formulaires par courriel. Destinataires fixés dans worker/formulaires.js ; voir MISE-EN-LIGNE.md, étape 4
+  "send_email": [{ "name": "COURRIEL", "allowed_sender_addresses": ["site@consulting-dfir.com"] }],
+  // Anti-abus : 5 envois par minute et par adresse IP
+  "ratelimits": [{ "name": "LIMITE", "namespace_id": "4101", "simple": { "limit": 5, "period": 60 } }],
   // Requis par Cloudflare pour construire un aperçu de chaque pull request (sans toucher au site en ligne)
   "previews": {},
   // Site statique : tout le dossier est publié, sauf ce qui est listé dans .assetsignore
